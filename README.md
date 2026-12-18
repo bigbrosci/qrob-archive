@@ -1,4 +1,20 @@
-# QRob
+# QRob (archived)
+
+> **Development continues in [Q-Robot](https://github.com/bigbrosci/q-robot).**
+> Use the [installation instructions](https://github.com/bigbrosci/q-robot/blob/main/install/INSTALL.md)
+> and [migration guide](https://github.com/bigbrosci/q-robot/blob/main/docs/migration.md)
+> for current commands. Please report issues in the active project.
+>
+> 本仓库已归档。后续开发和问题反馈请前往 [Q-Robot](https://github.com/bigbrosci/q-robot)。
+
+This repository preserves the earlier implementation for reproducibility.
+To keep an existing clone tied to this archive, run the following in that clone.
+
+```bash
+git remote set-url origin https://github.com/bigbrosci/qrob-archive.git
+```
+
+## Historical overview
 
 QRob (Q-robot) is a toolkit of small command-line helpers for everyday VASP
 work: preparing POSCAR, INCAR, KPOINTS and POTCAR inputs, reading OUTCAR and
@@ -19,28 +35,6 @@ QRob 是一套用于 VASP 日常处理的命令行小工具：准备输入文件
 | `install/` | Environment file and shell setup snippets |
 | `manual/` | Longer and historical documentation |
 | `tests/` | Regression tests |
-
-## Getting started
-
-```bash
-mkdir -p ~/bin && cd ~/bin
-git clone https://github.com/bigbrosci/qrob.git
-conda env create -f qrob/install/qrob_env.yml
-conda activate qrob
-```
-
-Then add the lines in [install/bashrc](install/bashrc) (or
-[install/zshrc](install/zshrc)) to your shell profile so the commands are on
-your `PATH`. Full steps are in [install/INSTALL.md](install/INSTALL.md), and
-an overview is in [manual/qrob.md](manual/qrob.md).
-
-POTCAR files are not included; you need your own licensed POTCAR library.
-
-## Tests
-
-```bash
-python -m pytest -q tests
-```
 
 ## License
 
